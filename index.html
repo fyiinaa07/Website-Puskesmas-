@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <style>
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+        background: #f0f4f8;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        padding: 20px;
+    }
+
+    .container {
+        background-color: #e0bbd4;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        max-width: 400px;
+        width: 100%;
+    }
+
+    h1 {
+        text-align: center;
+        color: #6e465d;
+        margin-bottom: 20px;
+    }
+
+    input[type="text"],
+    input[type="number"] {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 1rem;
+    }
+
+    button {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        background-color: #845b72;
+        border: none;
+        border-radius: 8px;
+        color: white;
+        font-weight: bold;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+        background-color: #cf9dc3;
+    }
+
+    @media (max-width: 500px) {
+        .container {
+            padding: 20px;
+        }
+
+        button, input {
+            font-size: 0.9rem;
+        }
+    }
+
+    .notice {
+        text-align: center;
+        margin-top: 15px;
+        color: #555;
+        font-size: 0.9rem;
+    }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Pendaftaran Pukesmas</h1>
+        <button onclick="cekKursiKosong()">Periksa kursi kosong</button>
+
+        <hr class="my-5" />
+
+        <input type="text" id="namaPasien" placeholder="Masukkan nama">
+        <input type="number" id="nomorKursi" placeholder="Pilih kursi (1-5)" min="1" max="5">
+        <button onclick="pilihKursi()">Daftar</button>
+
+        <hr class="my-5" />
+
+        <input type="text" id="panggil" placeholder="Masukkan nama pasien">
+        <button onclick="panggilPasien()">Panggil</button>
+
+        <hr class="my-5" />
+
+        <div class="notice">📢 Lihat hasilnya di <strong>console</strong> browser Anda!</div>
+    </div>
+
+    <script src="hm.js"></script>
+</body>
+
+

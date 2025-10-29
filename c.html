@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+      let kursi = [undefined, undefined, undefined, undefined, undefined];
+    
+      function panggilanPasien(nama) {
+      if (kursi.includes(nama)) {
+        console.log("Memanggil pasien " + nama);
+      } else {
+        console.log("Tidak ada pasien yang menunggu panggilan");
+      }
+        console.log(kursi);
+      }
+
+      panggilanPasien("adi");
+    </script>
+  
+    <script>
+      let arrayKursi2 = ['andi', undefined, 'budi', 'udin', 'beni'];
+    
+       function panggilanPasien(kursi, nama) {
+        let index = kursi.indexOf(nama);
+        if (index !== -1) {
+          kursi[index] = undefined;
+        }
+          console.log(kursi);
+        }
+        panggilanPasien(arrayKursi2, "adi");
+    </script>
+  
+    <script>
+      let arrayKursi3 = ['andi', undefined, 'budi', 'udin', 'beni'];
+    
+      function panggilanPasien(kursi, nama) {
+       let index = kursi.indexOf(nama);
+       if (index !== -1) {
+        console.log("Memanggil pasien " + nama);
+        kursi[index] = undefined;
+      } else {
+        console.log("Pasien dengan nama adi tidak di temukan");
+      }
+  
+      console.log(kursi);
+      }
+      panggilanPasien(arrayKursi3, "adi");
+    </script>
+</body>
+</html>

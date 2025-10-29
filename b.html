@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+   <script>
+    let arrayKursi = ["caca", "luna", "fina", "keyza", "shaviga"];
+    function pilihKursi(arr, nama, index) {
+      if (arr.length >= 5) {
+       console.log("Semua kursi sudah terisi silahkan tunggu");
+    } else {
+      arr[index] = nama;
+    }
+    console.log(arr);
+    }
+    pilihKursi(arrayKursi, "nasya", 4);
+   </script>
+
+   <script>
+   let arrayKursi2 = new Array(5).fill(undefined);
+   function pilihKursi(arr, nama, index) {
+      if (index >= arr.length || index < 0) {
+      console.log("Jumlah kursi yang disediakan hanya " + arr.length);
+    } else {
+      arr[index] = nama;
+    }
+    return arr;
+    }
+
+    pilihKursi(arrayKursi, "fina", 9);  
+    console.log(arrayKursi2);
+   </script>
+
+   <script>
+   let arrayKursi3 = ["caca", "vindis", "fina", "keyza", "shaviga"];
+   function pilihKursi(kursi, nama, nomor) {
+      if (kursi[nomor]) {
+      console.log(`Kursi ${nomor} sudah terisi`);
+    } else {
+      arr[index] = nama;
+    }
+    }
+
+    pilihKursi(arrayKursi3, "adi", 2);
+   </script>
+
+   <script>
+   let arrayKursi4 = [undefined, "adi", "budi", undefined, undefined];
+   function pilihKursi(kursi, nama, nomor) {
+      if (kursi[nomor]) {
+       console.log(`Pasien dengan nama ${nama} sudah terdaftar`);
+    } else {
+      arr[index] = nama;
+    }
+    }
+   
+   pilihKursi(arrayKursi, "adi", 0);
+   console.log(arrayKursi4);
+</script>
+</body>
+</html>

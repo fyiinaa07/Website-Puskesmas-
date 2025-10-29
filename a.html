@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    let kursi = ["vindis","vidi","caca","luna","keyza"];              
+      
+    function cekKursiKosongA() {                                            
+    let kursiKosong = []
+    
+    for (let i = 0; i < kursi.length; i++) {
+        if (!kursi[i]) {
+            kursiKosong.push(`Kursi ${i + 1}`);
+        }
+    } 
+    return kursiKosong;;
+        
+    }
+      let hasil = cekKursiKosongA();
+        
+        if (hasil.length === 0) {
+            console.log("Semua kursi sudah terisi, silahkan menunggu", kursi);
+      } else {
+            console.log("Kursi yang kosong:", hasil);
+      }
+      function cekKursiKosong(arrayKursiRuangTunggu) {
+        let indexKosong = [];
+        for (let i = 0; i < arrayKursiRuangTunggu.length; i++) {
+        if (arrayKursiRuangTunggu[i] === undefined) {
+            indexKosong.push(i);
+        }
+      }
+        
+        if (indexKosong.length === 0) {
+            console.log("Semua kursi sudah terisi silahkan tunggu");
+        } else {
+            console.log(indexKosong);
+        }
+        
+        return indexKosong;
+      }
+      
+      let arrayKosongSemua = [undefined, undefined, undefined, undefined, undefined,];
+      cekKursiKosong(arrayKosongSemua);
+      </script>
+</body>
+</html>
